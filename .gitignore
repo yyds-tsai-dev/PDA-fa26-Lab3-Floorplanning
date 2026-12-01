@@ -34,3 +34,6 @@ __pycache__/
 /reference/tb/checker
 /reference/Lab2/verifier
 /reference/lab2_student/verifier
+
+# grading outputs (student IDs, scores, hidden cases) - never commit
+grading/

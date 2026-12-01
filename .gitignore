@@ -37,3 +37,6 @@ __pycache__/
 
 # grading outputs (student IDs, scores, hidden cases) - never commit
 grading/
+# e3 submission exports and past result sheets (student data) - never commit
+/1151.535230-*.zip
+/Lab2_1st_demo - results_wide.csv
